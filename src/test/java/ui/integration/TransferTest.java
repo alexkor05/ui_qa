@@ -53,7 +53,7 @@ public class TransferTest {
         BigDecimal recipientTransactionAmount = recipientTransactionPage.getTransactionAmount();
 
         assertEquals(senderTransactionId, recipientTransactionId);
-        assertEquals(senderTransactionAmount, recipientTransactionAmount);
+        assertEquals(0, senderTransactionAmount.compareTo(recipientTransactionAmount));
 
 
     }

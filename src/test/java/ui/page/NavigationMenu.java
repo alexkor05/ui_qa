@@ -23,14 +23,11 @@ public class NavigationMenu extends BasePage{
 
     public TransferPage toTransfers() {
         webDriverWait.until(ExpectedConditions.visibilityOf(navTransfers)).click();
-//        navTransfers.click();
         return new TransferPage();
     }
 
     public TransactionPage toTransactions() {
-//        webDriverWait.until(ExpectedConditions.stalenessOf(navTransactions));
         webDriverWait.until(ExpectedConditions.visibilityOf(navTransactions)).click();
-//        navTransactions.click();
         return new TransactionPage();
     }
 
@@ -40,7 +37,6 @@ public class NavigationMenu extends BasePage{
 
     public LoginPage logout() {
         webDriverWait.until(ExpectedConditions.visibilityOf(logoutButton)).click();
-//        logoutButton.click();
         return new LoginPage();
     }
 

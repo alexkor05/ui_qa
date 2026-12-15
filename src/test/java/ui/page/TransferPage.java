@@ -55,7 +55,6 @@ public class TransferPage extends PersonalAccount{
 
     public TransferPage clickByBankAccountButton(){
         webDriverWait.until(ExpectedConditions.visibilityOf(byBankAccountButton)).click();
-//        byBankAccountButton.click();
         return this;
     }
 
@@ -69,13 +68,11 @@ public class TransferPage extends PersonalAccount{
             otpInput.sendKeys(otpCode);
             otpSubmitButton.click();
         }
-
         return this;
     }
 
 
     public BigDecimal getAvailableBalance() {
-//        return new BigDecimal(.findElement(availableBalance).getText().substring(1));
         return new BigDecimal(webDriverWait.until(ExpectedConditions.visibilityOfElementLocated(availableBalance)).getText().substring(1));
     }
 
